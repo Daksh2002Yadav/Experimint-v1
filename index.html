@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>My First PR - Calculator</title>
   <link rel="stylesheet" href="style.css" />
 </head>
@@ -15,8 +16,11 @@
       <button onclick="calculate('-')">−</button>
       <button onclick="calculate('*')">×</button>
       <button onclick="calculate('/')">÷</button>
+      <button onclick="square()">x²</button>
     </div>
     <h3>Result: <span id="result">—</span></h3>
+    <p id="history-label">History:</p>
+    <ul id="history"></ul>
   </div>
   <script src="app.js"></script>
 </body>
