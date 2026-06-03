@@ -78,7 +78,9 @@ function square() {
 function showResult(value, isError = false) {
   const el = document.getElementById('result');
   el.textContent = value;
-  el.style.color = isError ? '#dc2626' : '#4f46e5';
+  // branch-A: add logging and tweak colors for practice
+  console.log('branch-A showResult', value, isError);
+  el.style.color = isError ? '#ef4444' : '#1f2937';
 }
 
 /**

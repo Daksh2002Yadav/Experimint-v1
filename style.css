@@ -11,7 +11,8 @@ body {
   justify-content: center;
   align-items: center;
   min-height: 100vh;
-  background: #f0f4f8;
+  /* branch-A: subtle warm background for conflict practice */
+  background: #fff7ed;
 }
 
 /* ===== CALCULATOR CARD ===== */
